@@ -1,1 +1,5 @@
+git config --global user.name 4JN24CS074
+git config --global user.email likithagadade2006@gmail.com
+
 git log -n 5 --oneline
+
